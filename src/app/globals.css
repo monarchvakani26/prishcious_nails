@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-espresso: #14110D;
+    --bg-ivory: #F7F1E7;
+    --bg-ivory-card: #FFFFFF;
+    --bg-ivory-dark: #EFE8DC;
+    --terracotta: #C4703F;
+    --terracotta-dark: #A6562A;
+    --terracotta-light: #F7EFE8;
+    --gold-champagne: #D4AF7A;
+    --gold-champagne-light: #F9F3E8;
+    --charcoal: #1D1B18;
+    --charcoal-muted: #57524C;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-ivory);
+    color: var(--charcoal);
+  }
+
+  body {
+    background-color: var(--bg-ivory);
+    color: var(--charcoal);
+    font-family: var(--font-sans), sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif-display {
+    font-family: var(--font-serif), serif;
+  }
+}
+
+/* Custom Utilities for Luxury Design Overhaul */
+@layer utilities {
+  .text-terracotta {
+    color: var(--terracotta);
+  }
+  .bg-terracotta {
+    background-color: var(--terracotta);
+  }
+  .border-terracotta {
+    border-color: var(--terracotta);
+  }
+
+  .text-gold-champagne {
+    color: var(--gold-champagne);
+  }
+  .bg-gold-champagne {
+    background-color: var(--gold-champagne);
+  }
+  .border-gold-champagne {
+    border-color: var(--gold-champagne);
+  }
+
+  .bg-espresso {
+    background-color: var(--bg-espresso);
+  }
+  .bg-ivory {
+    background-color: var(--bg-ivory);
+  }
+  .bg-ivory-card {
+    background-color: var(--bg-ivory-card);
+  }
+
+  /* Glassmorphism Classes */
+  .glass-panel-hero {
+    background: rgba(20, 17, 13, 0.55);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(212, 175, 122, 0.35);
+    box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.4), 0 0 30px rgba(212, 175, 122, 0.15);
+  }
+
+  .glass-card-light {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(212, 175, 122, 0.35);
+    box-shadow: 0 15px 35px -5px rgba(196, 112, 63, 0.1);
+  }
+
+  .glass-pill-dark {
+    background: rgba(20, 17, 13, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 175, 122, 0.3);
+  }
+
+  .frosted-glass-nav {
+    background: rgba(20, 17, 13, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(212, 175, 122, 0.2);
+  }
+
+  /* Luxury Elevation Shadows */
+  .luxury-card-shadow {
+    box-shadow: 0 12px 35px -10px rgba(196, 112, 63, 0.12), 0 4px 12px rgba(20, 17, 13, 0.04);
+  }
+
+  .luxury-card-shadow-hover {
+    box-shadow: 0 25px 50px -12px rgba(196, 112, 63, 0.22), 0 8px 24px rgba(20, 17, 13, 0.08);
+  }
+}
+
+/* Ken Burns Slow Zoom Animation for Fallback Hero Image */
+@keyframes kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.1) translate(-1%, -1%);
+  }
+  100% {
+    transform: scale(1) translate(0, 0);
+  }
+}
+.animate-kenburns {
+  animation: kenburns 24s ease-in-out infinite alternate;
+}
+
+/* Hide scrollbar for carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F1E7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF7A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4703F;
+}
